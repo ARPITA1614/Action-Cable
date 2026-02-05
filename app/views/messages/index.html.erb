@@ -1,0 +1,10 @@
+<h1>Real-Time Chat</h1>
+
+<div id="messages">
+  <% @messages.each do |message| %>
+    <p><%= message.content %></p>
+  <% end %>
+</div>
+
+<input type="text" id="chat-input" placeholder="Type message...">
+<button id="send-btn">Send</button>
